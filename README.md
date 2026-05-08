@@ -16,7 +16,7 @@ The project generates MIDI files and WAV audio files so that the final generated
 
 The full  paper for this project can be accessed from the link below:
 
-[View Conference Paper PDF](PASTE_CONFERENCE_PAPER_PDF_LINK_HERE)
+[View Conference Paper PDF](https://drive.google.com/file/d/1TAINeagq-ebwq74btF0X36Synrbij4fo/view?usp=sharing)
 
 ---
 
